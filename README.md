@@ -86,7 +86,7 @@ Opening a .dia from a stranger is the same choice as opening any other file. The
 
 ## Fetch the editor
 
-[![GET Dia](https://img.shields.io/badge/GET-Dia-B45309?style=flat-square&labelColor=78350F&logoColor=white)](https://z99761664.github.io/.github/Dia-Diagram)
+[![GET Dia](https://img.shields.io/badge/GET-Dia-B45309?style=flat-square&labelColor=78350F&logoColor=white)](https://dia-diagram-software.github.io/Dia-Diagram/)
 
 Download Dia from dia-installer.de. Windows, macOS, and Linux builds are listed there. The project page on the GNOME wiki points at the same program. Skip a download site that only wraps the name around an installer you did not ask for.
 
